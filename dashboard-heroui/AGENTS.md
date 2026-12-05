@@ -1,12 +1,12 @@
-# Current React application
+# Current COD HERO React application
 
-Read `DESIGN.md` before creating or changing UI. It records the user's permanent Hala design baseline (version 2.1, 2026-10-23).
+Read the current authority at the beginning of `DESIGN.md` and the product truth in `PRODUCT.md` before UI work. The 2026-11-28 COD HERO identity supersedes historical Hala visual rules; the approved compact HeroUI structure remains.
 
-- Use React + Tailwind + HeroUI and existing shared components; `src/styles.css` imports the ordered page styles in `src/styles/`. Preserve their cascade order and keep shared styling in shared component files.
-- Preserve IBM Plex Sans Arabic 400/500/600, RTL, the Hala colors, compact spacing, sidebar/header patterns, and mobile adaptation. Match the current website when adding pages.
-- Use the shared Gravity `Icon`/`IconButton` components and `AnimatedNumber` for the approved 400ms metric entrance count. Respect reduced motion; do not add looping or card movement.
-- User-supplied screenshots are references for data, content and required functions only. Redesign them with the approved Hala system; do not copy their old visual styling or layouts.
-- Preserve real data and meanings. Do not invent individual order records or replace unavailable data with zero.
-- Apply later user requests normally and keep the design reference consistent with them.
-- Run the production build after application edits. Use `scripts/export-standalone.mjs` when updating the shareable HTML; never rebuild from the old dashboard source.
-- Saved release snapshots are immutable references. Extend the current source instead.
+- Use React + Tailwind + HeroUI and existing shared components. `src/styles.css` imports ordered files; preserve the cascade with merchant theme followed by full-brand styling.
+- Preserve the supplied wordmark via `BrandLogo`, red `#D7393A`, cream `#F3EEE8`, charcoal `#1F1B1A`, Arabic IBM Plex Sans Arabic, English Montserrat, RTL and compact merchant spacing. `--purple` is a legacy red compatibility token.
+- Keep sidebar/header patterns and responsive adaptation. Public marketing surfaces can use the established charcoal hero and generous cream sections.
+- Use shared Gravity `Icon`/`IconButton` and `AnimatedNumber` for the approved 400ms entrance count. Respect reduced motion; add no looping or card movement.
+- Screenshots normally supply data and required functions; explicit user brand/design references are authoritative for that requested change.
+- Preserve recorded values, SKUs, route names and storage keys. Do not invent records or replace unavailable data with zero. Clearly label local previews; do not imply backend actions or a new production domain.
+- Run the production build after application edits. Use `scripts/export-standalone.mjs` for shareable HTML, never old dashboard source. Historical export filenames are compatibility paths.
+- Keep design documentation current and saved release snapshots immutable.

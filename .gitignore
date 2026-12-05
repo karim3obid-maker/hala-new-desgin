@@ -19,3 +19,7 @@ __pycache__/
 
 # Regenerable source archive; the source itself is tracked
 /hala-react-project.zip
+
+# Local design review captures and workstation-only design settings
+**/.impeccable/review/
+**/.impeccable/config.local.json

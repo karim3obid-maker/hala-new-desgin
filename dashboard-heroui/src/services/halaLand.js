@@ -12,7 +12,7 @@ function database(){
     request.onupgradeneeded=()=>{request.result.createObjectStore('store');request.result.createObjectStore('pages',{keyPath:'id'});};
     request.onsuccess=()=>{const db=request.result;db.onversionchange=()=>{db.close();connection=null};resolve(db)};
     request.onerror=()=>reject(request.error);
-    request.onblocked=()=>reject(new Error('أغلق نسخ هلا لاند الأخرى ثم أعد المحاولة.'));
+    request.onblocked=()=>reject(new Error('أغلق نسخ كود هيرو لاند الأخرى ثم أعد المحاولة.'));
   }).catch(error=>{connection=null;throw error});
   return connection;
 }
@@ -93,6 +93,6 @@ export const halaLandService={
     const selected=[{...product,quantity:Number(offer.quantity)}];
     const pricing={mode:'cod',codTotal:offer.price};
     if(Object.keys(validateDraft(values,selected,pricing,landAddressPolicy)).length)throw new Error('راجع بيانات الطلب قبل الإرسال.');
-    return createOrder({...values,country:'السعودية',source:'هلا لاند',payment:'عند الاستلام',landPageId:page.id,landPageName:page.name,landPageSlug:page.slug,landSubmissionId:submissionId,landOfferId:offer.id,freeShipping:!!(halaLandPolicies.freeShipping||offer.freeShipping)},selected,pricing);
+    return createOrder({...values,country:'السعودية',source:'كود هيرو لاند',payment:'عند الاستلام',landPageId:page.id,landPageName:page.name,landPageSlug:page.slug,landSubmissionId:submissionId,landOfferId:offer.id,freeShipping:!!(halaLandPolicies.freeShipping||offer.freeShipping)},selected,pricing);
   },
 };

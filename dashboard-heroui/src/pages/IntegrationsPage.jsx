@@ -28,7 +28,7 @@ export default function IntegrationsPage(){
   }
   function confirmDisconnect(){setStores(items=>items.filter(item=>item.id!==disconnect.id));setDisconnect(null);notify('أُزيل المتجر من المعاينة فقط؛ لم يتغير أي ربط فعلي.')}
   return <div className="integrations-page">
-    <p className="page-description">اربط متجرك بهلا، وتابع كل منصاتك من مكان واحد.</p>
+    <p className="page-description">اربط متجرك بكود هيرو، وتابع كل منصاتك من مكان واحد.</p>
     <section aria-labelledby="connected-stores-title">
       <header className="integration-section-heading"><div><h2 id="connected-stores-title">المتاجر المرتبطة</h2><span>إدارة الربط الحالي لمتاجرك</span></div><span className="integration-count"><bdi>{stores.length}</bdi> متاجر</span></header>
       <div className="connected-stores-grid">

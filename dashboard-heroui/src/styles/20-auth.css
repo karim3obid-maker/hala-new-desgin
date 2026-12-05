@@ -1,0 +1,55 @@
+/* Focused authentication: one centered form, with the same account data and actions. */
+.hala-auth{background:#F3EEE8;color:#1F1B1A}
+.hala-auth-header{width:min(1120px,calc(100% - 64px));min-height:76px;margin:0 auto;flex-shrink:0;border-bottom:1px solid #DED5CC}
+.hala-auth-header .home-logo{width:148px;height:42px}
+.hala-auth .auth-back{min-height:40px;padding:6px 0;color:#665B54}
+.hala-auth-main{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:24px;width:min(720px,calc(100% - 40px));max-width:none;padding:32px 0 20px;margin:0 auto;flex:1}
+.hala-auth-form-panel,.is-register .hala-auth-form-panel{width:100%;max-width:520px;margin:0;background:#fff;border:1px solid #E0D6CD;border-radius:16px;padding:28px 32px 24px}
+.is-register .hala-auth-form-panel{max-width:680px}
+.hala-auth-tabs,.is-register .hala-auth-tabs{padding:0;border:0;border-bottom:1px solid #E9E1D8;background:none;border-radius:0;margin-bottom:25px;gap:24px}
+.hala-auth-tabs a{position:relative;flex:none;padding:0 0 13px;border-radius:0;font-size:13px;min-height:36px;color:#756A62}
+.hala-auth-tabs a[aria-current=page]{background:none;color:#A8282B;font-weight:600}
+.hala-auth-tabs a[aria-current=page]:after{content:'';position:absolute;inset-inline:0;bottom:-1px;height:2px;background:#D7393A;border-radius:2px}
+.hala-auth-form-panel h1{font-size:27px;line-height:1.55;color:#1F1B1A;letter-spacing:0}
+.auth-intro{font-size:13px;line-height:1.85;margin-top:7px;color:#6C625D;max-width:55ch}
+.hala-auth-form,.is-register .hala-auth-form{gap:18px;margin-top:25px}
+.auth-form-grid{column-gap:18px}
+.hala-auth-field{gap:7px}
+.hala-auth-field label{font-size:12px;font-weight:500;color:#3E3530}
+.hala-auth-input input,.hala-auth-field select{height:46px;border:1px solid #D8CDC3;background:#FAF8F5;border-radius:8px;padding-inline:12px;color:#1F1B1A;box-shadow:none;font-size:13px}
+.hala-auth-input input::placeholder{color:#81756E;font-size:12px;opacity:1}
+.hala-auth-input input:hover,.hala-auth-field select:hover{border-color:#A99789}
+.hala-auth-input input:focus,.hala-auth-field select:focus{border-color:#B52D30;outline:2px solid #B52D30;outline-offset:2px;box-shadow:none;background:#fff}
+.hala-auth-input:has(button) input{padding-inline-start:44px}
+.hala-auth-input .button{left:5px;top:6px;height:34px;width:34px;min-width:34px;color:#6C625D}
+.hala-auth .auth-forgot{font-size:12px;margin-top:-5px;color:#A8282B;min-height:28px;justify-self:end}
+.hala-auth .auth-submit.button{min-height:46px;border-radius:8px;background:#D7393A;border-color:#D7393A;color:#fff;display:flex;justify-content:space-between;padding-inline:16px;font-size:13px}
+.hala-auth .auth-submit.button:hover{background:#B52D30;border-color:#B52D30}
+.auth-preview-note{font-size:10px;line-height:1.8;margin-top:12px;color:#756A62}
+.auth-switch,.is-register .auth-switch{padding-top:19px;margin-top:21px;border-color:#E9E1D8;line-height:1.8;font-size:12px}
+.auth-switch a{color:#A8282B}
+.auth-notice{background:#FBE9E7;border-color:#EAC6BF;color:#8D2427;font-size:12px}
+.hala-auth-story{display:grid;grid-template-columns:minmax(0,1fr) 156px;position:relative;min-height:0;height:auto;max-height:none;width:100%;max-width:680px;background:#1F1B1A;border-radius:16px;overflow:hidden;isolation:auto}
+.hala-auth-story:after{display:none}
+.hala-auth-story>img{position:static;grid-column:2;grid-row:1;width:100%;height:100%;min-height:248px;object-fit:cover;object-position:60% center;z-index:auto}
+.auth-story-content{position:static;grid-column:1;grid-row:1;padding:24px 26px;color:#F3EEE8}
+.auth-story-content h2{font-size:20px;line-height:1.7;font-weight:500}
+.auth-story-content>p{font-size:11px;line-height:1.8;margin-top:7px;color:#DBD0C6}
+.auth-story-content>p br{display:none}
+.auth-story-badge{border:0;background:none;padding:0;font-size:10px;color:#F3EEE8;gap:6px;margin:15px 0 0}
+.auth-story-badge .icon{width:14px;height:14px;color:#F18782}
+.auth-story-points{display:flex;gap:13px;margin-top:12px;flex-wrap:wrap}
+.auth-story-points span{font-size:10px;color:#F3EEE8;gap:4px}
+.auth-story-points .icon{color:#F18782;width:13px;height:13px}
+.auth-story-content small{font-size:9px;color:#C4B8AF;opacity:1;margin-top:13px}
+.hala-auth-footer{font-size:10px;padding:14px 16px 20px;color:#756A62}
+@media(max-width:760px){
+ .hala-auth-header{width:calc(100% - 32px);min-height:68px}.hala-auth-header .home-logo{width:120px;height:36px}.hala-auth .auth-back{font-size:11px}
+ .hala-auth-main{width:calc(100% - 32px);padding:24px 0 12px;gap:20px}
+ .hala-auth-form-panel,.is-register .hala-auth-form-panel{padding:23px 20px 21px;border-radius:14px}
+ .hala-auth-form-panel h1{font-size:23px}.auth-intro{font-size:12px}
+ .hala-auth-tabs,.is-register .hala-auth-tabs{margin-bottom:21px;gap:25px}.hala-auth-tabs a{font-size:12px}
+ .hala-auth-form,.is-register .hala-auth-form{gap:17px;margin-top:22px}.auth-form-grid{grid-template-columns:1fr}.auth-form-grid .hala-auth-field{grid-column:1/-1}
+ .hala-auth-input input,.hala-auth-field select{font-size:16px;height:46px}.hala-auth-input input::placeholder{font-size:12px}
+ .hala-auth-story{display:block;border-radius:14px}.hala-auth-story>img{display:none}.auth-story-content{padding:21px}.auth-story-content h2{font-size:19px}.auth-story-content h2 br{display:none}.auth-story-content>p{font-size:11px}.auth-story-points{gap:12px}.auth-story-badge{margin-top:13px}
+}

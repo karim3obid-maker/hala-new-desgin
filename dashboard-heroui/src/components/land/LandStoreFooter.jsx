@@ -18,6 +18,6 @@ export default function LandStoreFooter({store}){
     <nav className="land-footer-policies" aria-label="سياسات المتجر">{Object.entries(policies).map(([key,item])=><button type="button" key={key} onClick={()=>setPolicy(key)}>{item.title}</button>)}</nav>
     {store.showWhatsapp&&store.whatsapp?<a href={'https://wa.me/'+store.whatsapp.replace('+','')} target="_blank" rel="noopener noreferrer"><Icon name="whatsapp"/>تواصل معنا على واتساب</a>:null}
     <div>{[['instagram','Instagram'],['facebook','Facebook'],['tiktok','TikTok']].map(([key,label])=>store[key]&&/^https:\/\//.test(store[key])?<a key={key} href={store[key]} target="_blank" rel="noopener noreferrer">{label}</a>:null)}</div>
-    <small>{store.name} · معاينة بواسطة هلا لاند</small>
+    <small>{store.name} · معاينة بواسطة كود هيرو لاند</small>
   </footer><AppModal open={!!policy} setOpen={open=>{if(!open)setPolicy(null)}} title={policies[policy]?.title||'سياسات المتجر'} className="land-policy-dialog"><p>{policies[policy]?.text}</p>{store.showWhatsapp&&store.whatsapp?<a className="land-text-link" href={'https://wa.me/'+store.whatsapp.replace('+','')} target="_blank" rel="noopener noreferrer">تواصل مع دعم المتجر</a>:<p className="land-help">دعم العملاء طوال أيام الأسبوع. تُضاف وسيلة التواصل من إعدادات المتجر.</p>}</AppModal></>;
 }

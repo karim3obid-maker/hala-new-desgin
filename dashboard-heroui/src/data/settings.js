@@ -1,7 +1,7 @@
 // Account details transcribed from the user's settings screenshots.
 export const settingsSnapshot={
   personal:{name:'karim obide',email:'karim3obid@gmail.com',phone:'+20 11 13336908',userType:''},
-  company:{name:'كريم عبيد',country:'',description:'هلا'},
+  company:{name:'كريم عبيد',country:'',description:'كود هيرو'},
 };
 export const companyCountries=['مصر','السعودية','الإمارات العربية المتحدة','الكويت','قطر','البحرين','عمان','الأردن','المغرب','الجزائر','تونس'];
 export const settingsSections=[

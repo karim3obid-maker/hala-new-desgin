@@ -1,0 +1,31 @@
+/* The supplied character lives below the photo hero, beside the operating journey. */
+.home-journey-with-mascot{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:55px;align-items:center}.home-journey-with-mascot .home-section-heading{align-items:flex-start;flex-direction:column;gap:20px}.home-journey-with-mascot .home-steps{grid-template-columns:1fr 1fr;gap:28px 24px}.home-journey-with-mascot .home-steps li:after{display:none}.home-journey-with-mascot .brand-mascot-caption{color:#5B4D45}.home-journey-with-mascot .brand-mascot-caption button{color:#1F1B1A;border-color:#9C8A7C}.home-journey-with-mascot .brand-mascot-caption button:hover{background:#F3EEE8;border-color:#B52D30}
+.brand-mascot{margin:0;position:relative;min-width:0;--mascot-x:0deg;--mascot-y:0deg;perspective:1000px}
+.brand-mascot-depth{transform:rotateX(var(--mascot-x)) rotateY(var(--mascot-y));transition:transform .25s cubic-bezier(.16,1,.3,1);transform-style:preserve-3d}
+.brand-mascot-character{transform-origin:50% 90%;animation:mascot-ready 5s ease-in-out infinite;animation-play-state:paused}
+.brand-mascot[data-moving=true] .brand-mascot-character{animation-play-state:running}
+.brand-mascot img{display:block;width:100%;object-fit:contain;user-select:none;pointer-events:none}
+.brand-mascot--hero{padding-top:5px;width:100%;max-width:480px;justify-self:center}
+.brand-mascot--hero img{height:475px;filter:drop-shadow(0 18px 14px #0005)}
+.brand-mascot-caption{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:18px;color:#DFD5CD;font-size:12px;min-height:40px}
+.brand-mascot-caption button{font:inherit;font-size:11px;color:#F3EEE8;border:1px solid #79635B;background:transparent;border-radius:8px;padding:8px 12px;min-height:36px;cursor:pointer}
+.brand-mascot-caption button:hover{background:#3B2323;border-color:#D7393A}.brand-mascot-caption button:disabled{color:#BEB2A9;cursor:default}
+.home-platform-flow{position:relative;padding-top:115px;margin-top:35px}
+.brand-mascot--compact{position:absolute;top:-70px;inset-inline-end:18px;width:190px;pointer-events:none}
+.brand-mascot--compact img{height:160px}.brand-mascot--compact .brand-mascot-character{animation:none}
+@keyframes mascot-ready{0%,100%{transform:translateY(0) rotateZ(-1deg)}45%{transform:translateY(-9px) rotateZ(1deg)}65%{transform:translateY(-6px) rotateZ(.5deg)}}
+@media(max-width:1000px) and (min-width:761px){.home-journey-with-mascot{gap:30px;grid-template-columns:1.2fr 1fr}.brand-mascot--hero img{height:420px}}
+@media(max-width:760px){.home-journey-with-mascot{grid-template-columns:1fr;gap:30px}.brand-mascot--hero{max-width:330px}.brand-mascot--hero img{height:335px}.brand-mascot-caption{font-size:11px;margin-top:10px;gap:15px}.brand-mascot-caption button{min-height:40px}.home-platform-flow{margin-top:45px;padding-top:110px}.brand-mascot--compact{width:170px;top:-55px;inset-inline-end:18px}.brand-mascot--compact img{height:145px}}
+@media(prefers-reduced-motion:reduce){.brand-mascot-character{animation:none}.brand-mascot-depth{transform:none;transition:none}.brand-mascot[data-motion-opt-in=true] .brand-mascot-character{animation:mascot-ready 5s ease-in-out infinite!important;animation-play-state:paused!important}.brand-mascot[data-motion-opt-in=true][data-moving=true] .brand-mascot-character{animation-play-state:running!important}}
+
+/* Restrained lightning behind the existing photo hero and parcel mascot. */
+.home-hero-photo-band{position:relative;isolation:isolate;overflow:hidden}.home-hero-photo-band>.home-hero{position:relative;z-index:1}
+.home-hero-lightning{position:absolute;z-index:0;inset:0;pointer-events:none;color:#D7393A;overflow:hidden}.home-hero-lightning>.cod-brand-bolt{position:absolute;width:260px;height:435px;inset-inline-start:34%;top:-50px;opacity:.1;transform:rotate(12deg);animation:hero-lightning-arrive 4s cubic-bezier(.16,1,.3,1) both}
+.brand-mascot--hero{isolation:isolate}.brand-mascot-depth,.brand-mascot-caption{position:relative;z-index:1}
+.brand-mascot-energy{position:absolute;inset:-20px -22px 55px;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 48%,#D7393A12,transparent 66%)}
+.brand-mascot-energy>.cod-brand-bolt{position:absolute;width:210px;height:350px;inset-inline-end:4%;top:12%;color:#D7393A;opacity:.1;transform:rotate(12deg);animation:mascot-lightning-energy 6s ease-in-out infinite;animation-play-state:paused}
+.brand-mascot[data-moving=true] .brand-mascot-energy>.cod-brand-bolt{animation-play-state:running}
+@keyframes hero-lightning-arrive{0%{opacity:.03;transform:translateY(-24px) rotate(12deg)}50%{opacity:.16}100%{opacity:.1;transform:translateY(0) rotate(12deg)}}
+@keyframes mascot-lightning-energy{0%,100%{opacity:.07;transform:translateY(0) rotate(12deg)}50%{opacity:.17;transform:translateY(-10px) rotate(12deg)}}
+@media(max-width:760px){.home-hero-lightning>.cod-brand-bolt{width:155px;height:260px;inset-inline-start:-25px;top:30px;opacity:.08}.brand-mascot-energy{inset:-10px 0 45px}.brand-mascot-energy>.cod-brand-bolt{width:155px;height:260px}}
+@media(prefers-reduced-motion:reduce){.home-hero-lightning>.cod-brand-bolt,.brand-mascot-energy>.cod-brand-bolt{animation:none}.brand-mascot[data-motion-opt-in=true] .brand-mascot-energy>.cod-brand-bolt{animation:mascot-lightning-energy 6s ease-in-out infinite!important;animation-play-state:paused!important}.brand-mascot[data-motion-opt-in=true][data-moving=true] .brand-mascot-energy>.cod-brand-bolt{animation-play-state:running!important}}

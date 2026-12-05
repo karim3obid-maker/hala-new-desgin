@@ -16,8 +16,8 @@
 .land-bundle-offers>legend,.land-bundle-heading{display:flex;align-items:center;gap:8px;width:100%;padding:12px;margin-bottom:16px;background:var(--sitar-soft);font-size:15px;font-weight:600;border-radius:8px;color:var(--sitar-ink)}
 .land-sitar .land-bundle-offers>.land-bundle-card{--bundle-color:#17191a;position:relative;display:flex;align-items:center;gap:10px;min-width:0;padding:22px 12px 15px;border:2px solid var(--line);border-radius:12px;background:var(--sitar-bg);color:var(--sitar-ink);transition:border-color 160ms,background-color 160ms}
 .land-sitar .land-bundle-offers>.is-duo{--bundle-color:#087c56;border-color:#087c5655;background:color-mix(in srgb,#087c56 5%,var(--sitar-bg))}
-.land-sitar .land-bundle-offers>.is-trio{--bundle-color:#7742b5;border-color:#7742b555;background:color-mix(in srgb,#7742b5 5%,var(--sitar-bg))}
-.dark .land-bundle-offers>.is-duo{--bundle-color:#76d9b5}.dark .land-bundle-offers>.is-trio{--bundle-color:#c3a0f1}.dark .land-bundle-offers>.land-bundle-card:not(.is-duo):not(.is-trio){--bundle-color:#eee}
+.land-sitar .land-bundle-offers>.is-trio{--bundle-color:#B54243;border-color:#B5424355;background:color-mix(in srgb,#B54243 5%,var(--sitar-bg))}
+.dark .land-bundle-offers>.is-duo{--bundle-color:#76d9b5}.dark .land-bundle-offers>.is-trio{--bundle-color:#E8A9AA}.dark .land-bundle-offers>.land-bundle-card:not(.is-duo):not(.is-trio){--bundle-color:#eee}
 .land-sitar .land-bundle-offers>.land-bundle-card.selected{border-color:var(--bundle-color);background:color-mix(in srgb,var(--bundle-color) 7%,var(--sitar-bg))}
 .land-bundle-card input{accent-color:var(--bundle-color);width:20px;height:20px;flex-shrink:0;margin:0}
 .land-bundle-card:focus-within{outline:2px solid var(--focus);outline-offset:3px}
@@ -31,8 +31,8 @@
 @container (max-width:360px){.land-bundle-copy>strong{font-size:13px}.land-bundle-price>b{font-size:15px}.land-sitar .land-bundle-offers>.land-bundle-card{gap:7px;padding-inline:10px}}
 
 /* Raised Hala order form, shared with the editor preview. */
-.land-sitar .land-hala-form{position:relative;isolation:isolate;background:var(--sitar-bg);border:1px solid color-mix(in srgb,var(--purple) 24%,var(--line));border-radius:16px;padding:20px;box-shadow:0 12px 36px #24104712;animation:land-form-halo 2.4s ease-in-out 3;overflow:visible}
-.land-sitar .land-hala-form:focus-within{border-color:var(--purple);box-shadow:0 0 0 3px color-mix(in srgb,var(--purple) 10%,transparent),0 12px 36px #24104712}
+.land-sitar .land-hala-form{position:relative;isolation:isolate;background:var(--sitar-bg);border:1px solid color-mix(in srgb,var(--purple) 24%,var(--line));border-radius:16px;padding:20px;box-shadow:0 12px 36px #45121312;animation:land-form-halo 2.4s ease-in-out 3;overflow:visible}
+.land-sitar .land-hala-form:focus-within{border-color:var(--purple);box-shadow:0 0 0 3px color-mix(in srgb,var(--purple) 10%,transparent),0 12px 36px #45121312}
 .land-order-modal-content>.land-hala-form{padding:18px;margin-block:4px 14px}
 .land-sitar .land-customer-heading{display:flex;align-items:center;gap:10px;padding:16px 12px;margin:4px 0;background:var(--sitar-soft);border-radius:9px;font-size:16px;line-height:1.7;font-weight:600;text-align:start}
 .land-customer-heading .icon{width:25px;height:25px;flex-shrink:0}
@@ -49,7 +49,7 @@
 .land-form-hala>span{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--purple)}.land-form-hala>small{font-size:10px;color:var(--muted)}
 .land-sitar .land-form-local-note{font-size:10px;line-height:1.8;color:var(--muted);margin:0}
 .land-hala-form .land-canvas-fields{grid-template-columns:1fr}.land-hala-form .land-canvas-fields>span{display:flex;align-items:center;gap:12px;min-height:52px;font-size:12px;border-radius:9px}.land-canvas-fields .icon{color:var(--muted);width:24px;height:24px;flex-shrink:0}
-@keyframes land-form-halo{0%,100%{box-shadow:0 12px 36px #24104712,0 0 0 0 #7742b500}50%{box-shadow:0 12px 36px #2410471a,0 0 0 5px #7742b51a}}
+@keyframes land-form-halo{0%,100%{box-shadow:0 12px 36px #45121312,0 0 0 0 #B5424300}50%{box-shadow:0 12px 36px #4512131a,0 0 0 5px #B542431a}}
 @media(prefers-reduced-motion:reduce){.land-sitar .land-hala-form{animation:none}}
 @container(max-width:400px){.land-sitar .land-hala-form{padding:14px}.land-sitar .land-customer-heading{font-size:14px;padding:13px 10px}.land-sitar .land-hala-form .land-order-submit.button{font-size:15px}.land-form-assurances{justify-content:flex-start;gap:10px}.land-form-assurances>span{font-size:10px}}
 

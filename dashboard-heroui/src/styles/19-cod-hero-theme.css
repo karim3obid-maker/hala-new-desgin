@@ -1,0 +1,72 @@
+/* COD HERO merchant palette. Root tokens also reach portalled menus and dialogs.
+   Public Hala pages and customer storefronts retain their own palettes. */
+:root:has(#overview) {
+  --accent: #D7393A;
+  --accent-foreground: #fff;
+  --accent-soft: #FAE8E5;
+  --accent-soft-foreground: #B92B2D;
+  --focus: #B92B2D;
+  --purple: #B92B2D; /* Compatibility token for existing shared components. */
+  --background: #F3EEE8;
+  --foreground: #1F1B1A;
+  --surface: #fff;
+  --surface-secondary: #F8F5F1;
+  --surface-tertiary: #EEE7DF;
+  --muted: #706660;
+  --border: #DED5CC;
+  --line: #E9E1D8;
+  --field-background: #F8F5F1;
+  --field-foreground: #1F1B1A;
+  --field-border: #DED5CC;
+  --field-placeholder: #706660;
+  color-scheme: light;
+}
+
+:root.dark:has(#overview) {
+  --accent: #D7393A;
+  --accent-soft: #3C2524;
+  --accent-soft-foreground: #FFAAA4;
+  --focus: #FFAAA4;
+  --purple: #FFAAA4;
+  --background: #151211;
+  --foreground: #F3EEE8;
+  --surface: #1F1B1A;
+  --surface-secondary: #292321;
+  --surface-tertiary: #342D2A;
+  --muted: #BEB2A9;
+  --border: #4B403B;
+  --line: #3B322E;
+  --field-background: #292321;
+  --field-foreground: #F3EEE8;
+  --field-border: #4B403B;
+  --field-placeholder: #BEB2A9;
+  color-scheme: dark;
+}
+
+#overview .topbar { background: var(--surface); }
+#overview .sidebar, .dark #overview .sidebar { background: var(--surface); }
+#overview :is(.search-control .input, .seller-id) {
+  background: var(--field-background);
+  border-color: var(--field-border);
+}
+#overview :is(.side-link, .side-sublink) { color: var(--muted); }
+#overview :is(.side-link.current, .side-sublink.current) { color: var(--purple); }
+#overview .side-link.current:before { background: var(--accent); }
+#overview .side-link.current > .icon,
+.dark #overview .metric-icon.tone-purple > .icon { color: var(--purple) !important; }
+#overview .section-heading { color: var(--foreground); }
+#overview .section-heading > .icon { color: var(--purple) !important; }
+#overview #sections > :is(#orders, #shipments) {
+  --group-tint: var(--surface-secondary);
+  --group-border: var(--border);
+  --group-accent: var(--foreground);
+}
+#overview .account-manager-card { background: var(--surface-secondary) !important; }
+#overview .account-manager-avatar { background: var(--accent-soft); color: var(--purple); }
+.dark:has(#overview) .tone-purple { --status-ink: var(--purple); }
+:root:has(#overview) .button--primary { background: var(--accent); color: var(--accent-foreground); }
+:root:has(#overview) .button--primary:hover { background: #BD2E30; }
+:root:has(#overview) .button--secondary { background: var(--accent-soft); color: var(--purple); }
+:root:has(#overview) .drawer-dialog { background: var(--surface); }
+:root:has(#overview) ::selection { background: var(--accent); color: #fff; }
+:root:has(#overview) :is(input, textarea) { caret-color: var(--purple); }

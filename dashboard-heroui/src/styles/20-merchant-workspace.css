@@ -1,0 +1,132 @@
+/* COD HERO operational refresh: charcoal navigation, a red selection, ruled data. */
+#overview {
+  --workspace-charcoal:#1F1B1A;
+  --workspace-ink:#F3EEE8;
+  --workspace-muted:#C5B9B1;
+  --workspace-line:#49403B;
+}
+#overview .sidebar,
+.dark #overview .sidebar,
+:root:has(#overview) .drawer-dialog {
+  background:var(--workspace-charcoal,#1F1B1A);
+  color:#F3EEE8;
+  border-color:#49403B;
+  padding:12px 10px;
+  scrollbar-color:#776B63 #1F1B1A;
+}
+#overview .sidebar .brand,
+:root:has(#overview) .drawer-dialog .brand {height:70px;margin-bottom:8px}
+#overview .sidebar .cod-brand-logo,
+:root:has(#overview) .drawer-dialog .cod-brand-logo {--brand-light-display:none;--brand-dark-display:block;background:transparent;padding:0}
+#overview.sidebar-collapsed>.sidebar .cod-brand-logo {background:transparent;padding:0}
+#overview .sidebar .nav-caption,
+:root:has(#overview) .drawer-dialog .nav-caption {color:#C5B9B1;font-size:10px;padding-top:8px}
+#overview .sidebar .nav-caption-tools,
+:root:has(#overview) .drawer-dialog .nav-caption-tools {border-color:#49403B;margin-top:12px;padding-top:16px}
+#overview .sidebar .side-link,
+:root:has(#overview) .drawer-dialog .side-link {color:#E2D8D1;border-radius:6px;min-height:38px}
+#overview .sidebar .side-link[href]:hover,
+:root:has(#overview) .drawer-dialog .side-link[href]:hover {background:#342D2A;color:#fff}
+#overview .sidebar .side-link.current,
+:root:has(#overview) .drawer-dialog .side-link.current {background:#D7393A;color:#fff}
+#overview .sidebar .side-link.current>.icon,
+:root:has(#overview) .drawer-dialog .side-link.current>.icon {color:#fff!important}
+#overview .sidebar .side-link.current:before,
+:root:has(#overview) .drawer-dialog .side-link.current:before {display:none}
+#overview .sidebar .side-subnav,
+:root:has(#overview) .drawer-dialog .side-subnav {border-color:#49403B}
+#overview .sidebar .side-link:focus-visible,
+:root:has(#overview) .drawer-dialog .side-link:focus-visible {outline-color:#FFAAA4}
+#overview .sidebar .account-manager-card,
+:root:has(#overview) .drawer-dialog .account-manager-card {background:#2B2522!important;border:1px solid #49403B;box-shadow:none;border-radius:10px;color:#F3EEE8;margin-top:18px}
+#overview .sidebar .account-manager-card :is(h3,.account-manager-phone),
+:root:has(#overview) .drawer-dialog .account-manager-card :is(h3,.account-manager-phone) {color:#F3EEE8}
+#overview .sidebar .account-manager-card p,
+:root:has(#overview) .drawer-dialog .account-manager-card p {color:#C5B9B1}
+#overview .sidebar .account-manager-avatar,
+:root:has(#overview) .drawer-dialog .account-manager-avatar {background:#44302D;color:#FFAAA4}
+
+/* A solid toolbar visually anchors the workspace. */
+#overview .topbar {background:#1F1B1A;color:#F3EEE8;border-bottom:1px solid #49403B;height:58px;backdrop-filter:none}
+#overview .topbar :is(.desktop-sidebar-toggle,.mobile-menu,.account-actions .button,.seller-id .button,.account-trigger,.account-name,.search-control>.icon) {color:#F3EEE8}
+#overview .topbar :is(.search-control .input,.seller-id) {background:#2B2522;color:#F3EEE8;border-color:#61534B;border-radius:6px}
+#overview .topbar .input::placeholder,
+#overview .topbar .seller-id-label {color:#C5B9B1}
+#overview .topbar .account-avatar {background:#44302D;color:#FFAAA4}
+#overview .topbar .account-actions {border-color:#49403B}
+#overview .topbar .search-results {color:var(--foreground)}
+#overview .topbar .button:focus-visible {outline-color:#FFAAA4}
+#overview .page-heading {min-height:70px;border-bottom:1px solid var(--border);margin-bottom:16px}
+#overview .page-heading h1 {font-size:24px;letter-spacing:0}
+#overview .filter-card {border:1px solid var(--border);border-radius:10px;box-shadow:none;padding:10px 12px}
+#overview :is(.date-trigger.button,.filter-card .select__trigger) {background:var(--surface);border-radius:6px}
+#overview :is(.card,.orders-list-card) {border-radius:12px;box-shadow:none;border:1px solid var(--border)}
+#overview .section-heading {gap:9px;margin-bottom:10px}
+#overview .section-heading h2 {font-size:16px}
+#overview #sections>:is(#orders,#shipments) {padding:0;border:0;border-radius:0;background:transparent;margin-top:24px}
+#overview #sections>:is(#orders,#shipments)>.section-heading {margin:0 0 10px}
+#overview .section-card {border-radius:12px}
+#overview .metrics {padding:6px 0}
+#overview .metric {padding:12px 16px;min-height:82px}
+#overview .metric-icon {border-radius:6px;width:28px;height:28px}
+#overview .metric-value {font-size:26px}
+#overview .metric.highlight {background:var(--accent-soft);border-radius:6px}
+#overview .ratio-heading h3 {font-weight:500}
+#overview .total-chip {border-radius:4px;background:var(--field-background);color:var(--muted)}
+#overview :is(.orders-list-toolbar,.orders-filters) {padding:12px 14px}
+#overview .order-tabs {gap:2px;padding-bottom:0}
+#overview .order-tab.button {border-radius:0;border-bottom:2px solid transparent;min-height:40px;height:40px}
+#overview .order-tab.selected {background:transparent;border-bottom-color:var(--accent);color:var(--purple)}
+#overview .orders-table th {font-weight:500;background:var(--surface-secondary);padding-block:12px}
+#overview .orders-table tbody tr:hover {background:var(--field-background)}
+#overview .button--primary {border-radius:6px}
+
+/* Task counts remain explicitly illustrative; links keep their existing destinations. */
+#overview .task-workspace {margin-top:24px;padding:18px;background:#1F1B1A;color:#F3EEE8;border-radius:12px}
+#overview .task-workspace-heading {display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+#overview .task-workspace-heading h2 {font-size:17px;font-weight:600}
+#overview .task-workspace-heading p {font-size:11px;color:#C5B9B1;margin-top:2px}
+#overview .task-workspace .today-tasks-demo {color:#C5B9B1;font-size:10px;white-space:nowrap}
+#overview .task-workspace-list {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #49403B}
+#overview .task-workspace-link {display:flex;align-items:center;gap:10px;padding:16px 12px 2px;min-width:0;border-radius:3px}
+#overview .task-workspace-link:not(:last-child) {border-inline-end:1px solid #49403B}
+#overview .task-workspace-icon {display:grid;place-items:center;flex-shrink:0;color:#FFAAA4}
+#overview .task-workspace-icon .icon {width:20px;height:20px}
+#overview .task-workspace-copy {display:grid;gap:6px;min-width:0;flex:1;font-size:12px}
+#overview .task-workspace-action {display:flex;align-items:center;gap:5px;font-size:10px;color:#C5B9B1}
+#overview .task-workspace-action .icon {width:12px;height:12px}
+#overview .task-workspace-link>bdi {font-size:30px;font-weight:600;line-height:1.2;color:#F3EEE8}
+#overview .task-workspace-link:hover {background:#342D2A}
+#overview .task-workspace-link:hover .task-workspace-action {color:#FFAAA4}
+#overview .task-workspace-link:focus-visible {outline:2px solid #FFAAA4;outline-offset:3px}
+@media(max-width:1150px) {
+  #overview .task-workspace-list {grid-template-columns:repeat(2,minmax(0,1fr))}
+  #overview .task-workspace-link {padding:12px}
+  #overview .task-workspace-link:nth-child(2) {border-inline-end:0}
+  #overview .task-workspace-link:nth-child(n+3) {border-top:1px solid #49403B}
+}
+@media(max-width:760px) {
+  #overview .topbar {height:56px}
+  #overview .page-heading {min-height:62px;padding:16px 0 12px;margin-bottom:12px}
+  #overview .page-heading h1 {font-size:22px}
+  #overview .task-workspace {padding:14px 10px;margin-top:18px}
+  #overview .task-workspace-heading {padding-inline:4px;gap:6px;align-items:flex-start}
+  #overview .task-workspace-heading h2 {font-size:16px}
+  #overview .task-workspace-heading p {font-size:10px;max-width:160px}
+  #overview .task-workspace-link {padding:12px 8px;gap:7px;min-height:86px;flex-wrap:wrap}
+  #overview .task-workspace-icon {display:none}
+  #overview .task-workspace-copy {font-size:11px;gap:7px}
+  #overview .task-workspace-link>bdi {font-size:25px}
+  #overview .metric {padding:10px 12px;min-height:82px}
+  #overview .metric-value {font-size:25px}
+}
+
+/* Homepage iconography and chart accents follow COD HERO red/charcoal. */
+#overview .dashboard-home .metric-icon {background:var(--accent-soft)!important}
+#overview .dashboard-home .metric-icon .icon {color:var(--purple)!important;filter:none}
+#overview .dashboard-home .shipping-failure-track {background:var(--line);--failure-color:var(--accent)}
+#overview .dashboard-home .shipping-failure-row:nth-child(even) .shipping-failure-track {--failure-color:var(--foreground)}
+#overview .dashboard-home .product-stat {color:var(--foreground)}
+#overview .dashboard-home .product-stat-percentage {background:var(--field-background);color:var(--muted)}
+#overview .dashboard-home .product-stat-value {color:var(--foreground)}
+#overview .dashboard-home .top-product-name img {filter:grayscale(1)}

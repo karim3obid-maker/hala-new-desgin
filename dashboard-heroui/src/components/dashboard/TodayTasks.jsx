@@ -1,5 +1,4 @@
 import {Link} from 'react-router';
-import {Section} from './Metrics';
 import {Icon} from '../ui/Icon';
 import {AnimatedNumber} from '../ui/AnimatedNumber';
 
@@ -12,13 +11,12 @@ const exampleTasks=[
 ];
 
 export function TodayTasks(){
-  return <>
-    <Section id="today-tasks" title="مهام اليوم" icon="clock">
-      <div className="today-tasks-intro"><p>ابدأ بالحالات التي تحتاج تدخلك</p><span className="today-tasks-demo"><Icon name="info"/>أعداد توضيحية</span></div>
-      <div className="today-tasks-grid">{exampleTasks.map(task=><article key={task.id} className="today-task" aria-labelledby={'today-task-'+task.id}>
-        <div className="today-task-heading"><span className="today-task-icon"><Icon name={task.icon}/></span><bdi dir="ltr"><AnimatedNumber value={task.count}/></bdi><h3 id={'today-task-'+task.id}>{task.title}</h3></div>
-        <Link className="today-task-action" to={task.path}>{task.action}<Icon name="chevron-left"/></Link>
-      </article>)}</div>
-    </Section>
-  </>;
+  return <section id="today-tasks" className="task-workspace" aria-labelledby="today-tasks-title">
+    <header className="task-workspace-heading"><div><h2 id="today-tasks-title">مهام اليوم</h2><p>ابدأ بالحالات التي تحتاج تدخلك</p></div><span className="today-tasks-demo"><Icon name="info"/>أعداد توضيحية</span></header>
+    <div className="task-workspace-list">{exampleTasks.map(task=><Link key={task.id} className="task-workspace-link" to={task.path} aria-label={task.action}>
+      <span className="task-workspace-icon"><Icon name={task.icon}/></span>
+      <span className="task-workspace-copy"><span>{task.title}</span><span className="task-workspace-action">{task.action}<Icon name="chevron-left"/></span></span>
+      <bdi dir="ltr"><AnimatedNumber value={task.count}/></bdi>
+    </Link>)}</div>
+  </section>;
 }

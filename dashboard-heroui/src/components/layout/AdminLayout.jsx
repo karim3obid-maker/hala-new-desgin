@@ -26,7 +26,7 @@ export function AdminLayout(){
   const matches=term&&available?allMetrics.filter(metric=>normalize(metric.label+' '+metricGroups[metric.group].label).includes(term)):[];
   useEffect(()=>{if(!notice)return;const id=setTimeout(()=>setNotice(''),2800);return()=>clearTimeout(id)},[notice]);
   useEffect(()=>{
-    document.title='هلا كوميرس | '+title;
+    document.title='كود هيرو | '+title;
     const target=location.state?.metricId?document.getElementById(location.state.metricId):document.getElementById('dashboard-content');
     target?.scrollIntoView({behavior:'instant',block:location.state?.metricId?'center':'start'});
     target?.focus({preventScroll:true});

@@ -1,0 +1,11 @@
+{
+  "date": "2026-11-28",
+  "note": "AI-edited illustrative operating photos, not photographs of actual COD HERO staff, customers or facilities. Original generated PNGs retained in Codex generated_images. JPEGs encoded at quality 83.",
+  "assets": {
+    "cod-hero-team.jpg": "Use case: text-localization and brand identity replacement. Edit image 1 warehouse photo for a COD HERO website hero. Preserve the exact people, poses, products, warehouse, natural light and landscape framing. Replace EVERY Hala kommers logo with the COD red lightning HERO wordmark from image 2. Change purple uniforms to deep black with red collar and sleeve trim, white COD HERO lettering and red lightning on chest. Box logo black lettering red lightning. Tape red instead of orange. No purple or old Hala text anywhere. Photorealistic professional fulfillment photograph, landscape 1536x1024.",
+    "cod-hero-delivery.jpg": "Edit image 1 only to rebrand it to COD HERO from reference image 2. Preserve exactly this man, customer, pose, box, house, lighting, composition and realism. All purple clothing becomes black with red collar trim. Cap black with red lightning mark. Box replaces Hala kommers with black COD then red lightning then HERO wordmark from reference. Tape red. Polo chest COD HERO white with red lightning. No old Hala logos or purple anywhere. Landscape professional realistic photo.",
+    "cod-hero-packing.jpg": "Rebrand this exact warehouse packing photo (image 1) using COD HERO identity (image 2). Keep the worker, pose, table, composition, products and natural lighting. All purple clothing and bins change to charcoal black, orange tape to red, shelving accents red. Worker black polo with red collar trim and small white COD red lightning HERO chest logo. Main kraft box has a modest black COD red lightning HERO logo. No Hala brand, no purple or orange branding. Realistic photographic image landscape.",
+    "cod-hero-english-light.png": "Origin: User-supplied COD HERO logo artwork, preserved by the shared BrandLogo component without recreating the lettering. Brand references supplied 28 November 2026.",
+    "dashboard-preview.png": "Origin: Screenshot of the local COD HERO React dashboard at http://127.0.0.1:4181/#/ captured 28 November 2026 with CUA. Illustrative frontend preview with existing demonstration data."
+  }
+}

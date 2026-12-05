@@ -1,4 +1,205 @@
+---
+name: COD HERO
+description: "لكل تاجر بطل — compact RTL commerce operations with a warm public identity"
+colors:
+  primary: "#D7393A"
+  primary-ink: "#B52D30"
+  cream: "#F3EEE8"
+  charcoal: "#1F1B1A"
+  surface: "#FFFFFF"
+  field: "#FAF7F3"
+  muted: "#6C625D"
+  border: "#E3DAD3"
+  accent-soft: "#FBE9E7"
+  auth-field: "#FAF8F5"
+  auth-field-border: "#D8CDC3"
+  dark-background: "#151211"
+  dark-surface: "#1F1B1A"
+  dark-secondary: "#292321"
+  dark-border: "#4B403B"
+  dark-muted: "#BEB2A9"
+  workspace-muted: "#C5B9B1"
+  workspace-line: "#49403B"
+  workspace-hover: "#342D2A"
+  workspace-copy: "#E2D8D1"
+  workspace-panel: "#2B2522"
+  workspace-field-border: "#61534B"
+  workspace-accent-soft: "#44302D"
+  workspace-accent-ink: "#FFAAA4"
+  workspace-scrollbar: "#776B63"
+  merchant-red-hover: "#BD2E30"
+  wallet-muted-red: "#A66060"
+  wallet-warm-gray: "#81736B"
+  wallet-dark-muted-red: "#D18C87"
+  wallet-dark-warm-gray: "#AFA099"
+typography:
+  body:
+    fontFamily: "IBM Plex Sans Arabic, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.6
+  title:
+    fontFamily: "IBM Plex Sans Arabic, sans-serif"
+    fontSize: "22px"
+    fontWeight: 600
+    lineHeight: 1.4
+  label:
+    fontFamily: "IBM Plex Sans Arabic, sans-serif"
+    fontSize: "12px"
+    fontWeight: 400
+    lineHeight: 1.5
+  latin:
+    fontFamily: "Montserrat, sans-serif"
+    fontSize: "14px"
+    fontWeight: 400
+    lineHeight: 1.6
+rounded:
+  field: "8px"
+  navigation: "6px"
+  filter: "10px"
+  section: "12px"
+spacing:
+  small: "8px"
+  field-inline: "10px"
+  content-inline: "20px"
+  section-gap: "18px"
+components:
+  button-primary:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.surface}"
+  input-filter:
+    backgroundColor: "{colors.field}"
+    textColor: "{colors.charcoal}"
+    rounded: "{rounded.field}"
+    height: "34px"
+  navigation-current:
+    backgroundColor: "{colors.accent-soft}"
+    textColor: "{colors.primary-ink}"
+    rounded: "{rounded.navigation}"
+  auth-input:
+    backgroundColor: "{colors.auth-field}"
+    textColor: "{colors.charcoal}"
+    rounded: "{rounded.field}"
+    height: "46px"
+  auth-submit:
+    backgroundColor: "{colors.primary}"
+    textColor: "{colors.surface}"
+    rounded: "{rounded.field}"
+    height: "46px"
+  section-card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.section}"
+---
+
+# COD HERO — Current design authority · 28 November 2026
+
+## Merchant system extension · 3 December 2026
+
+The approved dashboard palette now applies across the merchant workspace: orders and drafts, shipments, catalog, wallet, integrations, imports, affiliate, settings, help and supporting tools. `src/styles/22-system-brand.css` loads after the mascot layer and is the final merchant presentation layer. It overrides the historical semantic rainbow described below: red indicates actions and attention, charcoal/cream indicate ordinary and completed states. Status labels and distinct symbols preserve meaning without relying on color.
+
+Shared `Icon` colors resolve through merchant-scoped tokens. Merchant chart rendering uses red, foreground and neutral tones; wallet expense categories add muted red and warm gray. Public surfaces retain their existing tokens. Product imagery, option swatches, country flags and third-party platform marks retain their original colors. Dark mode uses the same hierarchy with readable light red ink. Shared cards, tabs, form alerts and tracking steps follow the compact dashboard vocabulary.
+
+Validation: production build passed; rendered orders, shipments, products, wallet, settings, affiliate, integrations (including its setup dialog), imports and marketing fund were reviewed in desktop views. The new-order form was checked at 390px in dark mode without horizontal page overflow.
+
+## Overview
+
+The user's supplied COD HERO identity replaces Hala Kommers across the current application: shared shell, public home, blog, authentication, merchant tools, and platform branding in storefront previews and exports. The approved compact HeroUI layout of 23 October remains the operational baseline. The tagline is **لكل تاجر بطل**. This is an explicitly selected identity; future work should extend it without reopening concept selection.
+
+**Current authority rule.** This preface supersedes all older identity, palette, logo, and English-font instructions below, including the earlier merchant-only color update and its public-page exception. The complete earlier document is retained as historical and functional context. Its route behavior, data meanings and density rules remain useful where current code agrees; its Hala visual rules are not current design authority.
+
+Implementation: [brand identity](src/styles/19-cod-hero-brand.css), [merchant theme](src/styles/19-cod-hero-theme.css), [ordered imports](src/styles.css), and shared components under `src/components/`. Merchant theme loads before full-brand styling; preserve that cascade. The scoped [merchant workspace](src/styles/20-merchant-workspace.css) and [authentication](src/styles/20-auth.css) overrides follow the brand layer. [Mascot styling](src/styles/21-brand-mascot.css) loads last and is scoped to the public character. Product facts and preview limits are in [PRODUCT.md](PRODUCT.md).
+
+## Colors
+
+Primary red marks actions, selection and brand accents. Cream is the light canvas; charcoal is primary text and the public hero/final-section ground. White cards and warm fields retain readable operational grouping. The frontmatter records final full-brand light primitives; semantic status colors continue to communicate success, danger, information and waiting separately from brand red.
+
+Merchant dark mode uses the warm background, surfaces, borders and muted text above. It keeps cream text, red actions and light red interactive ink. Exact scoped state values live in the two final CSS files; selector specificity can override the general primitives. The legacy `--purple` variable is a compatibility alias for the red identity, never permission to reintroduce purple.
+
+Light remains the initial mode. Dark is a manual choice during the current visit, with reduced-motion preferences respected.
+
+## Typography
+
+Arabic uses local IBM Plex Sans Arabic (400/500/600); English uses local Montserrat. The body stack places Montserrat first with IBM Arabic fallback. Preserve RTL, Arabic shaping, compact labels and tabular numeric treatments. Keep amounts, identifiers and dates directionally isolated with `bdi` where required. The supplied wordmark is artwork, never a recreation in either font.
+
+## Layout
+
+**Operate and persuade rule.** Merchant pages retain compact controls, dense useful tables, shared right sidebar/header and responsive drawers. The public homepage uses a charcoal hero, cream sections, red actions and more generous editorial spacing. Do not spread public hero sizing into merchant workflows.
+
+Merchant content has an existing maximum width (1760px), desktop inline padding (20px), section rhythm (18px), four-column metric groups and two columns on mobile. At the established mobile breakpoint (760px), sidebar becomes drawer and controls reflow; filter heights increase from 34px to 40px. Preserve route-specific adaptations and horizontal table access.
+
+### Public platform introduction — 28 November 2026
+
+In `HomePage.jsx`, `#platform` keeps its original descriptive copy and login link on the right and adds a charcoal semantic diagram on the left, titled **من الطلب إلى التحصيل.** The ordered list describes four existing service stages: order confirmation, stock preparation, shipping/follow-up, and collection/settlement. Cream text, restrained red icon tiles, connecting rules and the supplied bolt express the brand without a dashboard screenshot, invented metrics or new animation.
+
+The final platform block in `19-cod-hero-brand.css` defines equal desktop columns with a 64px gap, reduced to 30px at 1000px and below. At 760px and below, the section stacks in one column with a 27px gap. The diagram keeps 16px corners and uses semantic `figure`, `ol` and `figcaption` elements. This is a public-section pattern; it does not change merchant data surfaces.
+
+## Homepage brand palette — 28 November 2026
+
+The merchant homepage (`.dashboard-home`) uses red and charcoal for all metric icons, donut segments, reason bars and product figures. Icons keep their distinct shapes and the original Arabic state labels; values and percentages are unchanged. Confirmation and shipping charts use brand red, cancellation uses foreground charcoal (cream in dark mode), and reason bars alternate the same two colors. Product thumbnails are displayed in grayscale. Other operational pages retain their semantic status palettes; the shared charts apply the brand palette only inside the homepage wrapper.
+
+## Merchant navigation reduction — 28 November 2026
+
+At the user's request, the dashboard no longer renders the illustrative “مهام اليوم” section. The shared desktop sidebar, collapsed navigation and mobile drawer omit “الأسعار والخدمات”, “الحاسبة”, “عروض كود هيرو” and “كود هيرو لاند”. Account tools now begin at Settings. Existing route definitions, stored content and business data remain compatible; this is a removal from the displayed dashboard and navigation.
+
+## Merchant UI refresh — 28 November 2026
+
+The user requested a visibly different UI and selected the bolder direction with larger charcoal regions and clearer red. `src/styles/20-merchant-workspace.css` loads after both identity files and is the current merchant presentation authority. It changes presentation while keeping the existing route, data, controls and compact RTL workflow.
+
+The right sidebar and solid 58px toolbar use charcoal `#1F1B1A`, cream text, and a red current navigation item. The original white transparent wordmark (`src/assets/brand/cod-hero-english-dark.png`) appears directly on charcoal navigation and dark surfaces, without a cream plate. The dark-letter original remains on light surfaces. Sidebar collapse and the mobile drawer remain available, with visible keyboard focus and readable account controls. Desktop page titles are 24px in a 70px heading row, dropping to 22px on mobile.
+
+The dashboard's task area is a single charcoal workspace with four direct task links on wide screens and two columns at 1150px and below. It preserves each existing destination and the explicit illustrative-count label. Summary groups use plain headings followed by one ruled data surface; the old tinted outer frames are removed. Cards use a 12px radius, a fine border and no shadow, filters use 10px, and navigation/actions use 6px. Order tabs use a red underline and retain their counts and interactions. Charts, status colors, source values, fonts and restricted motion remain unchanged. On mobile, tables scroll inside their own containers and the task links remain touch accessible. Public home, authentication and customer storefront styling do not inherit these merchant overrides.
+
+### Authentication refresh — 28 November 2026
+
+The user requested a different authentication UI with the same data. [AuthPage](src/pages/AuthPage.jsx) and [20-auth.css](src/styles/20-auth.css) now use a centered white form on the cream page, with the supplied logo in a simple header (148px desktop, 120px mobile). The login form is at most 520px wide and registration at most 680px; desktop panel padding is 28px 32px 24px with 16px corners. Route links form understated underline tabs, with a red active rule. Warm fields and the red submit action are 46px high. Inputs retain labels, visible red focus outlines and password-visibility controls.
+
+A compact charcoal story panel sits below the form, with illustrative packing photography beside cream text. At 760px and below, registration fields stack, panel corners become 14px, and only the story image is hidden; its text remains visible. Mobile inputs use 16px text without changing control height. This centered flow supersedes earlier split-screen authentication compositions and does not change merchant or storefront layouts.
+
+Login retains email and password. Registration retains full name, email, phone, country, business name, password and confirmation. Native required/email validation, confirmation matching, field autocomplete and visibility toggles remain. Submission and password recovery expose honest local-preview notices; no account is created, credentials sent or data persisted. Captures are recorded under `.impeccable/review/auth-*.png`.
+
+## Elevation & Depth
+
+Use warm tonal layers, fine boundaries and the existing restrained card shadow (`0 3px 16px #3F121306`). Avoid decorative depth on operational information. Existing overlay shadows remain appropriate for menus and dialogs. Metrics use the shared `AnimatedNumber` entrance count (400ms); reduced motion shows final values immediately. Do not add looping or card movement to merchant UI. The explicitly requested public journey mascot below is the scoped motion exception.
+
+## Shapes
+
+Reuse the incumbent shape vocabulary: softly curved fields, selected navigation, filter bars and section cards defined above. The public offer banner uses its existing larger container. The red bolt is a brand signature, not a repeating decoration around every card.
+
+## Components
+
+- **Logo:** use shared `BrandLogo` with [the supplied transparent wordmark](src/assets/brand/cod-hero-english-light.png), preserving the original 472:102 aspect ratio. Standard shell/drawer width is 148px; mobile public width is 120px. Dark surfaces use the cream holding shape; collapsed navigation uses the bolt. Keep accessible naming. Invoice and map branding reuse the same artwork.
+- **Navigation and controls:** reuse `AdminLayout`, sidebar, header, shared Gravity `Icon`/`IconButton`, HeroUI controls and `AppModal`. Preserve active states, keyboard focus, disabled states and clear icon-button names. Status needs text as well as color.
+- **Data surfaces:** preserve compact filters, section cards, metric rows and meaningful empty/unavailable states. Brand changes must not alter recorded values or table semantics.
+- **Brand mascot:** [BrandMascot](src/components/ui/BrandMascot.jsx) uses transparent PNG artwork generated from the user's COD HERO character sheet: a red helmet with white bolt, black/red outfit and friendly courier silhouette. The current parcel artwork is `src/assets/mascot/cod-hero-parcel-happy.png`: the user-requested laughing edit has curved smiling eyes, an open mouth and a slightly lowered red mask, preserving costume, parcel and pose. The original `cod-hero-parcel.png` is retained unused; layout, placement and motion are unchanged. At the user’s latest correction, the original `cod-hero-team.jpg` figure and caption are restored in the homepage hero, retaining its existing 545px desktop minimum height. The animated parcel pose sits lower in `#journey`, after services, beside the existing four steps; the compact laptop pose remains static above the platform diagram. The journey uses desktop columns of 1.25fr/1fr with a 55px gap and two-column steps; tablet columns become 1.2fr/1fr with a 30px gap. At 760px and below, steps precede the mascot in a single column with a 30px gap. Caption and play/pause controls use dark ink on the cream journey surface. Exact prompts, source image origins and processing are recorded in [PROVENANCE.json](src/assets/mascot/PROVENANCE.json). These are 3D-rendered raster illustrations animated with CSS and perspective, not a rigged 3D mesh or WebGL scene.
+- **Mascot motion:** only the parcel character in the journey has a 5s ease-in-out loop, rising by at most 9px and rotating between −1° and +1°. A visible play/pause button controls it. `IntersectionObserver` and document visibility stop motion offscreen or in a hidden tab. Pointer tilt spans 12° around Y and 8° around X (±6°/±4°); it is disabled for touch, pause and reduced motion. Reduced motion defaults to a static character; the explicit play button can opt into the loop while perspective remains disabled. The laptop pose never animates. Parcel character image height is 475px desktop, 420px tablet and 335px mobile; compact image height is 160px desktop and 145px mobile. The separately authorized faint lightning backdrop below shares this control; do not extend these exceptions to other content or merchant cards.
+- **Subtle lightning backdrops:** the user requested a faint animated bolt behind the original hero photo/text and behind the lower parcel mascot. Both use decorative `BrandBolt` layers hidden from assistive technology with pointer events disabled. The hero bolt plays one 4s entrance (opacity .03 → .16 → .10, settling after a 24px vertical arrival); it never loops and is static under reduced motion. The parcel backdrop combines a faint red radial tint with a 6s bolt cycle (opacity .07–.17 and 10px vertical travel). Its loop follows the existing mascot `data-moving` state, including pause, offscreen/document visibility and explicit reduced-motion opt-in. The compact laptop has no lightning effect. Keep these layers behind content and preserve legibility; the restored hero photo and lower journey composition remain unchanged.
+- **Public imagery:** local `src/assets/brand/cod-hero-packing.jpg`, `cod-hero-team.jpg` and `cod-hero-delivery.jpg` are generated illustrations of operations, not evidence of actual facilities, personnel or delivery performance. The user removed the dashboard screenshot from the public platform introduction on 28 November 2026; a semantic order-flow diagram now fills the adjacent area. Preserve truthful surrounding copy.
+
+## Do's and Don'ts
+
+- Do apply COD HERO consistently to user-facing platform names, artwork and exports.
+- Do preserve routes, storage compatibility, recorded SKUs, business data, RTL and operational density.
+- Do keep customer-authored storefront content and configurable customer branding meaningful.
+- Don't invent a production domain, backend integration, financial action or verified service claim.
+- Don't redraw the exact supplied wordmark or restore historical Hala/purple/orange branding.
+- Don't edit archived release snapshots; they document the prior approval.
+
+---
+
+<details>
+<summary>Historical design and functional record — superseded visual identity</summary>
+
 # Hala Kommers — نظام التصميم الدائم 2.1
+
+## الشعار الأصلي COD HERO — 28 نوفمبر 2026
+
+يستخدم `BrandLogo` ملف المستخدم الشفاف الأصلي `src/assets/brand/cod-hero-english-light.png` بدل كتابة الاسم بخط بديل. يحافظ على نسبة 472:102، بعرض 148px داخل القائمة ودرج الهاتف، وبعرض 120px في هيدر الموبايل. في الوضع الداكن يظهر على أرضية كريمية صغيرة لحفظ وضوح النص الفحمي والبرق الأحمر دون تغيير ألوان الصورة. القائمة المصغرة تستخدم رمز البرق وحده، مع اسم وصول واضح. كل مواضع المكوّن المشترك تستخدم نفس الأصل.
+
+## ألوان لوحة التاجر COD HERO — 28 نوفمبر 2026
+
+بطلب المستخدم تُستخدم ألوان المرجع المرفق في لوحة التاجر: الأحمر `#D7393A` للأزرار والإجراءات، الأوف وايت `#F3EEE8` لخلفية الموقع، والفحمي `#1F1B1A` للنصوص ولأسطح الوضع الداكن. الأسطح الفاتحة بيضاء، والتحديد أحمر خفيف `#FAE8E5` مع نص أحمر أغمق `#B92B2D` للحفاظ على التباين. في الداكن الخلفية `#151211` والبطاقات `#1F1B1A` والنص `#F3EEE8`، مع نص تفاعلي `#FFAAA4`. هذا التحديث يحل محل ألوان لوحة التاجر البنفسجية والمحايدة السابقة فقط؛ تبقى ألوان الحالات الدلالية، IBM وRTL والكثافة والتخطيط والشعار الحالي والبيانات كما هي. الفاتح هو الافتراضي. صفحات هلا العامة ومتاجر العملاء تحتفظ بألوانها الخاصة.
+
+التنفيذ: `src/styles/19-cod-hero-theme.css` بعد ملفات الستايل الحالية؛ المتغير `--purple` اسم توافق قديم يتبع الأحمر الآن. القيم الجاهزة القديمة لدرجات البنفسجي داخل صفحات اللوحة تتبع المتغيرات المشتركة، والرسم المالي يقرأ متغيرات المظهر. هذه هي مرجعية الألوان الحالية عند إضافة صفحات للوحة.
 
 ## الوضع الداكن الأسود — 24 أكتوبر 2026
 
@@ -499,3 +700,5 @@ The draft product section offers «سعر الوحدة» (default) and «إجم�
 ## الفاند التسويقي — 25 أكتوبر 2026
 
 صفحة `/marketing-fund` داخل غلاف التاجر ورابط مستقل بعد المحفظة. تنقسم إلى بطاقتين: طلب حساب إعلاني جديد باختيار تيك توك أو فيسبوك أو سناب شات وبريد إلكتروني صالح، وإعادة شحن حساب حالي باختياره من قائمة وكتابة مبلغ موجب بالدولار. لا توجد حسابات إعلانية فعلية في بيانات المشروع؛ تبدأ القائمة فارغة، ويمكن إضافة حساب موجود بمعرّفه ومنصته إلى المعاينة المحلية لاختبار تدفق الشحن. تجهيز الطلبات يظهر تأكيدًا داخل الصفحة، ولا يفتح حسابًا أو يرسل طلبًا أو ينفذ دفعًا حقيقيًا. الحالة تُمسح عند إعادة التحميل. التصميم يستخدم IBM وRTL والمتغيرات المشتركة، مع عمودين على الكمبيوتر وعمود واحد على الهاتف ودعم الوضع الداكن ولوحة المفاتيح.
+
+</details>

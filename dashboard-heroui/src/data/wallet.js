@@ -25,7 +25,7 @@ export const performance = [
 
 // Expense categories requested by the user. Missing amounts remain unknown.
 export const additionalExpenses = [
-  {name:'منتجات هلا شير',total:'8.00'},
+  {name:'منتجات كود هيرو شير',total:'8.00'},
   {name:'مصاريف إعلانات',total:'0.00'},
   {name:'نقل بضاعة إلى المخزن',total:null},
   {name:'استيراد بضاعة من الصين',total:null},

@@ -1,0 +1,88 @@
+/* Shared merchant presentation — extend the approved dashboard to every tool.
+   Labels, icons and amounts retain meaning independently of the palette. */
+:root:has(#overview) {
+  --icon-purple:var(--purple);
+  --icon-green:var(--purple);
+  --icon-red:var(--purple);
+  --icon-blue:var(--purple);
+  --icon-cyan:var(--purple);
+  --icon-amber:var(--purple);
+  --icon-orange:var(--purple);
+  --success:var(--accent);
+  --success-foreground:#fff;
+  --warning:var(--accent);
+  --warning-foreground:#fff;
+  --danger:var(--accent);
+  --danger-foreground:#fff;
+  --wallet-chart-rose:#A66060;
+  --wallet-chart-gray:#81736B;
+}
+:root.dark:has(#overview) {--wallet-chart-rose:#D18C87;--wallet-chart-gray:#AFA099}
+
+/* Metrics and shared breakdowns no longer switch palette between routes. */
+#overview .metric-icon {background:var(--accent-soft)!important}
+#overview .metric-icon .icon {color:var(--purple)!important;filter:none}
+#overview .shipping-failure-track {background:var(--line);--failure-color:var(--accent)}
+#overview .shipping-failure-row:nth-child(even) .shipping-failure-track {--failure-color:var(--foreground)}
+#overview :is(.product-stat,.product-stat-value,.order-amount,.detail-total) {color:var(--foreground)}
+#overview .product-stat-percentage {background:var(--field-background);color:var(--muted)}
+#overview .top-product-name img {filter:grayscale(1)}
+
+/* Status names and distinct check/clock/error symbols remain visible. */
+:root:has(#overview) :is(.tone-purple,.tone-green,.tone-blue,.tone-cyan,.tone-amber,.tone-orange,.tone-red) {
+  --status-ink:var(--foreground);
+  background:var(--field-background);
+  color:var(--foreground);
+}
+:root:has(#overview) :is(.tone-red,.tone-amber,.tone-orange) {
+  --status-ink:var(--purple);
+  background:var(--accent-soft);
+  color:var(--purple);
+}
+:root:has(#overview) :is(.order-status,.call-result-icon) {color:var(--status-ink,var(--foreground));background:var(--field-background)}
+:root:has(#overview) .order-status.tone-red {background:var(--accent-soft);color:var(--purple)}
+#overview :is(.catalog-stock,.catalog-prices>div+div strong,.product-key-facts>div:first-child strong,.draft-phone-valid,.draft-summary-facts dd.positive,.gain strong) {color:var(--foreground)}
+#overview :is(.draft-summary-facts dd.negative,.loss strong,.draft-field-error,.draft-failure-reason,.field-required,.shipment-date-error,.settings-error,.marketing-fund-error,.offer-error) {color:var(--purple)}
+#overview :is(.product-saved-status,.integration-status,.settings-store-status.active) {background:var(--field-background);color:var(--foreground);border-color:var(--border)}
+#overview :is(.integration-status.pending,.settings-store-status.inactive) {background:var(--accent-soft);color:var(--purple);border-color:var(--border)}
+#overview :is(.draft-detail-warning,.draft-edit-alert,.import-error-summary,.catalog-testing-notice,.catalog-testing-fee,.catalog-low-stock-notice,.marketing-fund-result,.settings-payment-note) {
+  background:var(--accent-soft);color:var(--purple);border-color:var(--border);border-radius:10px;box-shadow:none;
+}
+#overview :is(.draft-edit-alert.resolved,.marketing-fund-result) {background:var(--field-background);color:var(--foreground)}
+#overview :is(.catalog-testing-notice-icon,.catalog-testing-badge,.catalog-stock.catalog-testing-stock) {background:var(--accent-soft);color:var(--purple)}
+#overview .catalog-tabs .catalog-testing-tab.button {background:var(--field-background);color:var(--foreground);border-color:var(--border);box-shadow:none}
+#overview .catalog-tabs .catalog-testing-tab.button.selected {background:var(--accent-soft);color:var(--purple);border-color:var(--accent)}
+#overview .catalog-tabs .catalog-testing-tab .catalog-testing-badge {background:var(--accent-soft);color:var(--purple)}
+#overview .catalog-discounts-category.button {background:var(--accent)!important;color:#fff!important;border-color:var(--accent)!important}
+#overview .catalog-discounts-category.button.selected {background:#BD2E30!important;border-color:#BD2E30!important}
+#overview .catalog-product.catalog-product-low-stock {background:var(--accent-soft);border-color:var(--accent);box-shadow:none}
+#overview .catalog-stock.catalog-stock-low {color:var(--purple)}
+
+/* Tracking is consistent across orders, shipments and import details. */
+#overview .order-progress li.active {--stage-color:var(--accent)!important}
+#overview .order-progress li.active>span {background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:none}
+#overview .order-progress li.active :is(strong,.stage-current-label) {color:var(--purple)}
+#overview .order-progress li.complete>span {background:var(--field-background);border-color:var(--border);color:var(--foreground)}
+#overview .order-progress li.complete:after {background:var(--border)}
+#overview .stage-complete-label {color:var(--muted)}
+#overview :is(.shipment-journey .current,.import-progress .current) .shipment-stage-icon,
+#overview .import-progress .current .import-stage-icon {background:var(--accent-soft);border-color:var(--accent);color:var(--purple);box-shadow:none}
+#overview .shipment-journey .current :is(strong,small) {color:var(--purple)}
+#overview .import-progress .complete .import-stage-icon {background:var(--field-background);border-color:var(--border);color:var(--foreground)}
+#overview .import-steps .done>span {background:var(--field-background);color:var(--foreground)}
+
+/* Shared form, tab and surface vocabulary; keep each route's responsive layout. */
+#overview :is(.affiliate-card,.integration-store-card,.wallet-summary-compact,.wallet-expense-chart,.settings-section,.marketing-fund-card,.import-form-card,.land-settings-card) {border-radius:12px;border-color:var(--border);box-shadow:none}
+#overview :is(.wallet-tabs,.settings-tabs,.shipment-tabs,.catalog-tabs,.land-tabs) {background:var(--surface);border-color:var(--border)}
+#overview :is(.wallet-tab,.shipment-tab,.catalog-tab,.settings-tab,.land-tab) {border-radius:6px}
+#overview :is(.wallet-tab.selected,.shipment-tab.selected,.catalog-tab.selected,.settings-tab.selected,.land-tab.selected) {background:var(--accent-soft);color:var(--purple)}
+#overview :is(.catalog-testing-fee,.wallet-local-status) {border-radius:6px}
+#overview :is(.land-free-shipping,.partner-application-success>.icon,.land-order-success>.icon) {color:var(--purple)!important}
+#overview .account-manager-whatsapp {background:var(--accent);color:#fff;border-radius:6px}
+#overview .account-manager-whatsapp:hover {background:#BD2E30}
+:root:has(#overview) .drawer-dialog .account-manager-whatsapp {background:var(--accent);color:#fff}
+:root:has(#overview) :is(.app-dialog,.select__popover,.notifications-popover) {border-color:var(--border)}
+:root:has(#overview) .app-dialog {border-radius:12px}
+:root:has(#overview) .app-dialog :is(.integration-field-error,.land-error,.form-error) {color:var(--purple)}
+:root:has(#overview) :is(.integration-disconnect-confirm.button,.land-danger.button) {background:var(--accent);color:#fff}
+:root:has(#overview) :is(.land-menu-danger,.settings-delete,.disconnect-store.button) {color:var(--purple)}

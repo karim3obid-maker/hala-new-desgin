@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-28",
+  "mode": "built-in image_gen",
+  "reference": "User-supplied COD HERO Character Sheet, codex-clipboard-1e3e0c4b-32e0-43fc-a81a-282783012623.png",
+  "implementation": "Transparent 3D-rendered raster artwork animated with CSS and pointer-driven perspective; not a rigged 3D mesh.",
+  "assets": {
+    "cod-hero-parcel.png": {
+      "original": "/Users/mac/.codex/generated_images/01a22253-0820-79f2-be91-aea905fc2a19/exec-e3220fc6-ac5b-4fe5-a0ec-5772cde433b2.png",
+      "prompt": "Use case: stylized-concept. Create one clean isolated full-body 3D mascot cutout for COD HERO landing-page hero, faithful to the attached character sheet (reference only). Exactly the same adorable chibi courier ninja: oversized glossy red helmet with white lightning bolt, warm cream face opening and confident black eyes, red face guard, circular black/red earpieces, black zip jacket with red trim, black cargo trousers, black/red/white sneakers and red delivery backpack. Pose like the large left character: friendly thumbs up with one gloved hand, holding a small kraft parcel in the other. Three-quarter frontal view, entire body and shoes within frame, generous transparent margin, premium toy-like cinematic 3D rendering with crisp details, soft studio lighting. Parcel can have a red lightning symbol only, no lettering. No sheet, no text, no captions, no logos floating outside character, no background or floor. Genuine transparent alpha background. This is one mascot only, not multiple views.",
+      "processing": "Proportionate sips resize to maximum 1000px, alpha retained."
+    },
+    "cod-hero-laptop.png": {
+      "original": "/Users/mac/.codex/generated_images/01a22253-0820-79f2-be91-aea905fc2a19/exec-3558be7d-c1be-4c8b-8765-846cd451ef02.png",
+      "prompt": "Use case: stylized-concept. Produce ONE isolated full-body 3D COD HERO mascot on genuine transparent alpha background for a website. Attached character sheet is strict character identity reference. Reproduce the same glossy red helmet white lightning, cream face black friendly focused eyes, red mask, black jacket red trim, black/red cargo trousers and chunky red/white/black shoes, red backpack. Pose seated comfortably on the ground using a small charcoal laptop on lap, as the bottom-right action pose of reference. Three-quarter view facing slightly toward viewer's right. Laptop lid displays only a white lightning symbol. Premium polished collectible-toy 3D rendering, studio lighting, complete silhouette including shoes and backpack, no cropping, no props beyond laptop, no text or surrounding infographic, no floor, no background, no border. Transparent padding around character. Preserve all costume details.",
+      "processing": "Proportionate sips resize to maximum 900px, alpha retained."
+    },
+    "cod-hero-parcel-happy.png": {
+      "original": "/Users/mac/.codex/generated_images/01a22253-0820-79f2-be91-aea905fc2a19/exec-e179c0a1-1375-407b-b6d0-1665f6c85e95.png",
+      "edit_target": "cod-hero-parcel.png",
+      "prompt": "Edit this exact COD HERO 3D mascot cutout. Change ONLY facial expression to a warm visibly laughing happy expression: curved closed smiling eyes, relaxed eyebrows with no angry inward slant, a wide joyful open smiling mouth visible in the cream face area by lowering the red mask slightly below the mouth. Keep the same red helmet with white lightning, circular earpieces, head size and silhouette, exact black/red jacket, backpack, thumbs-up hand, parcel, stance, sneakers, camera framing and 3D render materials. No changes to body pose or props. Preserve genuine transparent alpha background, full body and exact image proportions. No added text, no background. Friendly laughing courier hero, unmistakably cheerful rather than angry.",
+      "processing": "Proportionate sips resize to maximum1000px; alpha retained.",
+      "status": "Current parcel pose; original stern pose retained unused."
+    }
+  }
+}

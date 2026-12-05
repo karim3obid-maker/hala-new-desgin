@@ -23,7 +23,7 @@ export function validatePage(page,pages,products){
   if(!page.name.trim()||page.name.length>100)errors.name='أدخل اسمًا للصفحة بحد أقصى 100 حرف.';
   if(!validSlug(page.slug))errors.slug='استخدم حروفًا إنجليزية صغيرة وأرقامًا وشرطات، حتى 64 حرفًا.';
   else if(pages.some(item=>item.id!==page.id&&item.slug===page.slug))errors.slug='هذا الرابط مستخدم لصفحة أخرى.';
-  if(!products.some(product=>product.id===page.productId))errors.productId='اختر منتجًا من كتالوج هلا.';
+  if(!products.some(product=>product.id===page.productId))errors.productId='اختر منتجًا من كتالوج كود هيرو.';
   if(pageOffers(page).length>5||pageOffers(page).some(offer=>!validOffer(offer.quantity,offer.price))||new Set(pageOffers(page).map(o=>Number(o.quantity))).size!==pageOffers(page).length)errors.offer='أضف حتى 5 عروض بكميات مختلفة من 1 إلى 999، وأسعار أكبر من صفر وبمنزلتين عشريتين كحد أقصى.';
   const settings={...pageDefaults,...page.settings};
   if(!settings.ctaText.trim()||settings.ctaText.length>60)errors.ctaText='أدخل نص زر الشراء بحد أقصى 60 حرفًا.';

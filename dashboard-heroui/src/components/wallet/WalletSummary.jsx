@@ -11,10 +11,10 @@ export function WalletSummary(){
 function ExpenseBreakdown(){
  const [active,setActive]=useState(null);
  const categories=[
-  {name:'خدمات التأكيد',value:serviceFees.filter(row=>row.group==='التأكيد').reduce((sum,row)=>sum+Number(row.total),0),color:'#6F46BD'},
-  {name:'الشحن والتوصيل',value:serviceFees.filter(row=>row.group==='الشحن'&&!row.percentage).reduce((sum,row)=>sum+Number(row.total),0),color:'#FB8500'},
-  {name:'رسوم التحصيل COD',value:serviceFees.filter(row=>row.percentage).reduce((sum,row)=>sum+Number(row.total),0),color:'#09A5BC'},
-  ...additionalExpenses.filter(row=>row.total!==null).map((row,index)=>({name:row.name,value:Number(row.total),color:['#3978D5','#13A876'][index%2]})),
+  {name:'خدمات التأكيد',value:serviceFees.filter(row=>row.group==='التأكيد').reduce((sum,row)=>sum+Number(row.total),0),color:'var(--accent)'},
+  {name:'الشحن والتوصيل',value:serviceFees.filter(row=>row.group==='الشحن'&&!row.percentage).reduce((sum,row)=>sum+Number(row.total),0),color:'var(--foreground)'},
+  {name:'رسوم التحصيل COD',value:serviceFees.filter(row=>row.percentage).reduce((sum,row)=>sum+Number(row.total),0),color:'var(--muted)'},
+  ...additionalExpenses.filter(row=>row.total!==null).map((row,index)=>({name:row.name,value:Number(row.total),color:['var(--wallet-chart-rose)','var(--wallet-chart-gray)'][index%2]})),
  ];
  const total=categories.reduce((sum,row)=>sum+row.value,0);
  let offset=0;

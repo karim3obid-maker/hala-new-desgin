@@ -7,7 +7,7 @@
 .dark :is(.side-link,.side-sublink,.side-sublink.current){color:var(--foreground)}
 .dark :is(.side-link.current,.side-sublink.current){background:var(--accent-soft)}
 .dark .side-link.current:before{background:var(--foreground)}
-.dark .side-link.current>.icon,.dark .metric-icon.tone-purple>.icon{color:#C3A4F8!important;filter:none}
+.dark .side-link.current>.icon,.dark .metric-icon.tone-purple>.icon{color:#EAB2B2!important;filter:none}
 .dark .account-manager-avatar{background:var(--surface-tertiary);color:var(--foreground)}
 .dark #overview .logo-crop{background:transparent;border-radius:0}
 .dark #overview .hala-brand-logo{filter:grayscale(1) invert(1);mix-blend-mode:screen}
@@ -24,8 +24,8 @@
 .dark .button--primary{background:#303033;color:#FFF}
 .dark .button--primary:hover{background:#3A3A3E}
 .dark .button--secondary{background:var(--surface-tertiary);color:var(--foreground)}
-.dark .icon[style*="rgb(39, 10, 94)"],.dark .icon[style*="#270A5E"]{color:#C3A4F8!important}
-.dark .tone-purple{--status-ink:#C3A4F8}.dark .tone-green{--status-ink:#65D99A}.dark .tone-red{--status-ink:#FF7589}.dark .tone-blue{--status-ink:#76AAFF}.dark .tone-cyan{--status-ink:#67D5E8}.dark .tone-amber{--status-ink:#F2CC66}.dark .tone-orange{--status-ink:#FFB45F}
+.dark .icon[style*="rgb(39, 10, 94)"],.dark .icon[style*="#D7393A"]{color:#EAB2B2!important}
+.dark .tone-purple{--status-ink:#EAB2B2}.dark .tone-green{--status-ink:#65D99A}.dark .tone-red{--status-ink:#FF7589}.dark .tone-blue{--status-ink:#76AAFF}.dark .tone-cyan{--status-ink:#67D5E8}.dark .tone-amber{--status-ink:#F2CC66}.dark .tone-orange{--status-ink:#FFB45F}
 .dark :is(.order-status,.call-result-icon){color:var(--status-ink,var(--foreground));background:color-mix(in srgb,var(--status-ink,var(--foreground)) 12%,var(--surface))}
 .dark .metric-icon .icon{color:var(--status-ink,var(--foreground))!important;filter:none}
 .dark :is(.catalog-category.button.selected,.draft-pricing-switch button[aria-pressed="true"],.import-steps .active>span,.wallet-invoice-table thead th,.partner-detail-page .offer-start,.button.product-add-button,.land-create-link,.land-canvas-submit,.land-canvas-buy,.skip-link){background:var(--surface-tertiary);color:var(--foreground);border-color:var(--border)}
